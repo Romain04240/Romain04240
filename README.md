@@ -4,16 +4,34 @@
 
 [English](#-english) · [Français](#-français) · [Blanc-Conseil](https://www.blanc-conseil.fr/) · [LinkedIn](https://www.linkedin.com/in/romain04240/)
 
+## ✨ Selected projects / Projets à découvrir
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Romain04240/Oust"><img src="https://raw.githubusercontent.com/Romain04240/Oust/main/Design/oust-icon-1024.png" width="104" alt="Icône originale d’Oust"><br><strong>Oust</strong></a><br>
+      Inspect Mac storage and battery.<br><em>Comprendre le stockage et la batterie du Mac.</em>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Romain04240/facturx-check"><img src="https://raw.githubusercontent.com/Romain04240/facturx-check/main/docs/images/capture-facture-valide.png" width="230" alt="Analyse locale d’une facture de démonstration"><br><strong>Factur-X Check</strong></a><br>
+      Inspect Factur-X PDFs locally.<br><em>Examiner les PDF Factur-X en local.</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Romain04240/tacho"><img src="https://raw.githubusercontent.com/Romain04240/tacho/main/Docs/images/window.png" width="230" alt="Historique de l’activité du Mac dans Tacho"><br><strong>Tacho</strong></a><br>
+      Find out what slowed your Mac down.<br><em>Comprendre après coup ce qui a ralenti le Mac.</em>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Romain04240/nxnative-flex"><img src="https://raw.githubusercontent.com/Romain04240/nxnative-flex/main/docs/screenshots/engine-menu.png" width="200" alt="Menu de gestion des versions du moteur NXNative Flex"><br><strong>NXNative Flex</strong></a><br>
+      A macOS interface for NxNative.<br><em>Une interface macOS pour NxNative.</em>
+    </td>
+  </tr>
+</table>
+
 ## 🌍 English
 
 I’m an independent IT consultant. I help businesses in Nice and Monaco keep their IT running: Windows and Mac support, systems and networks, Microsoft 365 migrations, and hands-on training. I also build apps and web tools that make everyday tasks easier.
-
-### 🛠️ Open-source tools
-
-- **[Oust](https://github.com/Romain04240/Oust)** · A native macOS utility for understanding disk usage and checking battery health.
-- **[Factur-X Check](https://github.com/Romain04240/facturx-check)** · A Mac app and command-line tool that inspect Factur-X PDFs locally.
-
-- **[Tacho](https://github.com/Romain04240/tacho)** · A local macOS activity recorder that helps explain slowdowns after they happen.
 
 ### 📱 Apps and web products
 
@@ -28,13 +46,6 @@ I’m an independent IT consultant. I help businesses in Nice and Monaco keep th
 ## 🇫🇷 Français
 
 Je suis consultant informatique indépendant. J’accompagne des entreprises à Nice et à Monaco sur le support Windows et Mac, l’administration des systèmes et réseaux, les migrations Microsoft 365 et la formation des utilisateurs. Je développe aussi des applications et des services web qui simplifient des tâches du quotidien.
-
-### 🛠️ Outils open source
-
-- **[Oust](https://github.com/Romain04240/Oust)** · Utilitaire macOS natif pour comprendre l’usage du stockage et consulter l’état de la batterie.
-- **[Factur-X Check](https://github.com/Romain04240/facturx-check)** · Application Mac et outil en ligne de commande pour examiner des PDF Factur-X localement.
-
-- **[Tacho](https://github.com/Romain04240/tacho)** · Journal d’activité local pour comprendre après coup ce qui a ralenti le Mac.
 
 ### 📱 Applications et services web
 
