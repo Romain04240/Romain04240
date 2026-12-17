@@ -9,7 +9,7 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/Romain04240/Oust"><img src="https://raw.githubusercontent.com/Romain04240/Oust/main/Design/oust-icon-1024.png" width="104" alt="Icône originale d’Oust"><br><strong>Oust</strong></a><br>
+      <a href="https://github.com/Romain04240/Oust"><img src="https://raw.githubusercontent.com/Romain04240/Oust/main/docs/screenshots/explorer.png" width="230" alt="Explorateur Oust : répartition du stockage d’un volume de démonstration"><br><strong>Oust</strong></a><br>
       Inspect Mac storage and battery.<br><em>Comprendre le stockage et la batterie du Mac.</em>
     </td>
     <td align="center" width="50%">
@@ -23,7 +23,7 @@
       Find out what slowed your Mac down.<br><em>Comprendre après coup ce qui a ralenti le Mac.</em>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/Romain04240/nxnative-flex"><img src="https://raw.githubusercontent.com/Romain04240/nxnative-flex/main/docs/screenshots/engine-menu.png" width="200" alt="Menu de gestion des versions du moteur NXNative Flex"><br><strong>NXNative Flex</strong></a><br>
+      <a href="https://github.com/Romain04240/nxnative-flex"><img src="https://raw.githubusercontent.com/Romain04240/nxnative-flex/main/docs/screenshots/build-a-game.png" width="230" alt="Fenêtre principale de NXNative Flex : préparation d’un projet"><br><strong>NXNative Flex</strong></a><br>
       A macOS interface for NxNative.<br><em>Une interface macOS pour NxNative.</em>
     </td>
   </tr>
