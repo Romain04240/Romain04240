@@ -4,7 +4,25 @@
 
 [English](#-english) · [Français](#-français) · [Blanc-Conseil](https://www.blanc-conseil.fr/) · [LinkedIn](https://www.linkedin.com/in/romain04240/)
 
-## ✨ Selected projects / Projets à découvrir
+## ✨ Flagship products / Applications phares
+
+| Project / Projet | What it does / En bref |
+| :--- | :--- |
+| **[Invoicio](https://apps.apple.com/fr/app/invoicio-facturation-artisans/id6829393310)** · App Store | Quotes and invoices for independent professionals · Devis et facturation pour les indépendants. |
+| **[QRissimo](https://qrissimo.fr/)** | QR codes, registration and event check-in · QR codes, inscriptions et accueil d'événements. |
+| **[Zesam](https://apps.apple.com/fr/app/zesam/id6813782610)** · App Store | Two-factor authentication · Authentification à deux facteurs. |
+
+## 🚧 In development / En développement
+
+| Project / Projet | What it does / En bref |
+| :--- | :--- |
+| **[ScribWave](https://github.com/Romain04240/ScribWave)** · Source preview | Free, local-first macOS dictation; an independent community fork of BetterWispr's historical open-source code. · Dictée macOS, projet communautaire issu du code libre historique de BetterWispr. |
+| **Ordopile** · macOS | Local document OCR, sorting and search · Numérisation, OCR, classement et recherche documentaire en local. |
+| **Beyond Your Screen** · Apple platforms | Video playback, with a focus on native Apple experiences · Lecteur vidéo pensé pour l’expérience Apple native. |
+
+*These three projects are in development; no public installer is announced here. / Ces trois projets sont en développement ; aucun installateur public n’est annoncé ici.*
+
+## 🛠️ Open-source tools / Outils libres
 
 <table>
   <tr>
@@ -35,13 +53,13 @@ I’m an independent IT consultant. I help businesses in Nice and Monaco keep th
 
 ### 📱 Apps and web products
 
-- **[Zesam](https://apps.apple.com/app/zesam/id6813782610)** · Two-factor authentication codes for iPhone, iPad and Mac.
 - **[Invoicio](https://apps.apple.com/app/invoicio-facturation-artisans/id6829393310)** · Quotes and invoicing for independent professionals, on iPhone, iPad and Mac.
+- **[Zesam](https://apps.apple.com/app/zesam/id6813782610)** · Two-factor authentication codes for iPhone, iPad and Mac.
 - **[QRissimo](https://qrissimo.fr/)** · Custom QR codes, event registration and check-in.
 - **[Équancia](https://equancia.fr/)** · A web community for people on a weight-management journey.
 - **[PosteChasse](https://postechasse.fr/)** · Web mapping and group organisation for hunting parties.
 
-**🎬 In development:** Beyond Your Screen, a video player for iPhone, iPad, Mac and Apple TV.
+**In development:** ScribWave (macOS dictation), Ordopile (local document management), and Beyond Your Screen (video player for Apple platforms).
 
 ## 🇫🇷 Français
 
@@ -49,10 +67,10 @@ Je suis consultant informatique indépendant. J’accompagne des entreprises à 
 
 ### 📱 Applications et services web
 
-- **[Zesam](https://apps.apple.com/fr/app/zesam/id6813782610)** · Codes d’authentification à deux facteurs sur iPhone, iPad et Mac.
 - **[Invoicio](https://apps.apple.com/fr/app/invoicio-facturation-artisans/id6829393310)** · Devis et facturation pour les indépendants, sur iPhone, iPad et Mac.
+- **[Zesam](https://apps.apple.com/fr/app/zesam/id6813782610)** · Codes d’authentification à deux facteurs sur iPhone, iPad et Mac.
 - **[QRissimo](https://qrissimo.fr/)** · QR codes personnalisés, inscriptions et accueil d’événements.
 - **[Équancia](https://equancia.fr/)** · Portail communautaire autour du suivi du poids.
 - **[PosteChasse](https://postechasse.fr/)** · Service web de cartographie des postes et d’organisation des groupes de chasse.
 
-**🎬 En développement :** Beyond Your Screen, un lecteur vidéo pour iPhone, iPad, Mac et Apple TV.
+**En développement :** ScribWave (dictée macOS), Ordopile (gestion documentaire locale) et Beyond Your Screen (lecteur vidéo pour les plateformes Apple).
